@@ -7,8 +7,11 @@ VariaMos can be used in different roles:
 - **Language developer**: The primary function is to create, modify or extend the capability of the languages.
 - **Core developer**: The primary function is to create, modify or extend the core capabilities.
 
+The bug-tracker is a simple and efficient way to track bugs on the VariaMos tool.
+It helps users and developers to improve the quality of software.
+
 What would you like to do with the VariaMos Bug-tracker?
 - [Environment setup](https://github.com/SamNzo/Bug-tracker-VariaMos#usage)
 - Developer wiki
-- User wiki
+- [User wiki](https://github.com/SamNzo/Bug-tracker-VariaMos/wiki/How-it-works)
 

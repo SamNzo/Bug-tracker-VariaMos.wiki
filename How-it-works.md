@@ -49,6 +49,10 @@ To see only issues that have been assigned to you, select the **myBugs** filter.
 
 They also can delete any user's note.
 
+Finally, they can download JSON files attached to an issue on its detailed page.
+
+<img src="https://github.com/SamNzo/Bug-tracker-VariaMos/blob/master/screenshots/download.png">
+
 ## Admin management
 Admins can see the admin list, remove or grant admin privilege to other users.
 

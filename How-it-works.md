@@ -77,3 +77,6 @@ Once it is linked, if they are assigned an issue on the bug tracker it will also
 
 <img src="https://github.com/SamNzo/Bug-tracker-VariaMos/blob/master/screenshots/admin settings.png">
 
+To verify the Github username; the **personal access token** field is required.
+You can check [here](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token) if you don't know how to generate one.
+

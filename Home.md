@@ -11,7 +11,7 @@ The bug-tracker is a simple and efficient way to track bugs on the VariaMos tool
 It helps users and developers to improve the quality of software.
 
 What would you like to do with the VariaMos Bug-tracker?
-- Want to know how to setup your work environment? Check the [here](https://github.com/SamNzo/Bug-tracker-VariaMos#usage).
+- Want to know how to setup your work environment? Check [here](https://github.com/SamNzo/Bug-tracker-VariaMos#usage).
 - Want to know how the app is built? Check the dev wiki
 - Want to know how to use the tracker? Check the [user wiki](https://github.com/SamNzo/Bug-tracker-VariaMos/wiki/How-it-works).
 

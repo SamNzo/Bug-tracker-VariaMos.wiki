@@ -45,6 +45,29 @@ This section is about what admins can do with the app.
 Admins can update, close, re-open, delete and assign issues to other admins.
 To do so, click on the actions dots on the right or on the respective buttons on the issue page.
 <img src="https://github.com/SamNzo/Bug-tracker-VariaMos/blob/master/screenshots/issues management.png">
-To only see issues that have been assigned to you, click the **myBugs** buttons.
+To see only issues that have been assigned to you, select the **myBugs** filter.
 
 They also can delete any user's note.
+
+## Admin management
+Admins can see the admin list, remove or grant admin privilege to other users.
+
+To add an admin click on the **Add admin** button.
+You will see the following panel giving you two options.
+
+<img src="https://github.com/SamNzo/Bug-tracker-VariaMos/blob/master/screenshots/add admin options.png">
+
+You can grant admin privileges to already existing user(s).
+
+<img src="https://github.com/SamNzo/Bug-tracker-VariaMos/blob/master/screenshots/add admin.png">
+
+Or you can invite someone who does not have an account.
+To do so, enter their email adress and they will receive and invitation.
+By signing up with the invitation link they will be granted admin privileges.
+
+<img src="https://github.com/SamNzo/Bug-tracker-VariaMos/blob/master/screenshots/invite admin.png">
+
+To see other admins click on the **View admins** button. Then you can remove permissions.
+
+<img src="https://github.com/SamNzo/Bug-tracker-VariaMos/blob/master/screenshots/admin list.png">
+

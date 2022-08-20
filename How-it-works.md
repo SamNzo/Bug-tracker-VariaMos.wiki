@@ -71,3 +71,9 @@ To see other admins click on the **View admins** button. Then you can remove per
 
 <img src="https://github.com/SamNzo/Bug-tracker-VariaMos/blob/master/screenshots/admin list.png">
 
+## Settings
+If admins have permissions on the VariaMos Github repository they can link their Github account with the tracker.
+Once it is linked, if they are assigned an issue on the bug tracker it will also be assigned to them on Github and vice versa.
+
+<img src="https://github.com/SamNzo/Bug-tracker-VariaMos/blob/master/screenshots/admin settings.png">
+

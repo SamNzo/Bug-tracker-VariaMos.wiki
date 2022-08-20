@@ -8,7 +8,7 @@ VariaMos can be used in different roles:
 - **Core developer**: The primary function is to create, modify or extend the core capabilities.
 
 What would you like to do with the VariaMos Bug-tracker?
-- Environment setup
+- [Environment setup](https://github.com/SamNzo/Bug-tracker-VariaMos#usage)
 - Developer wiki
 - User wiki
 

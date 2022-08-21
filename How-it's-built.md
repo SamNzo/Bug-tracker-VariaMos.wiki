@@ -23,4 +23,6 @@ The following diagram shows an example of what happens when an issue is created 
 
 The same process happens when closing, re-opening, updating, assigning or deleting an issue and when posting, editing or removing a note.
 
+The synchronization is only made possible by the **personal access token** of the owner of the VariaMos repository **(the scope has to be set to repo)**.
+
 

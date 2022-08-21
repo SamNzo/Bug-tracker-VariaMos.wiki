@@ -19,7 +19,7 @@ Whenever an issue is added/updated on the app, a request is made to the API and 
 
 The following diagram shows an example of what happens when an issue is created on the app **or** on Github.
 
-<img src="https://github.com/SamNzo/Bug-tracker-VariaMos/blob/master/screenshots/api example2.png">
+<img src="https://github.com/SamNzo/Bug-tracker-VariaMos/blob/master/screenshots/api example2.drawio.png">
 
 The same process happens when closing, re-opening, updating, assigning or deleting an issue and when posting, editing or removing a note.
 

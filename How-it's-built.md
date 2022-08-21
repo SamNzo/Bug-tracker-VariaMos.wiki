@@ -11,3 +11,4 @@ The database management system is **PostgreSQL**.
 <img src="https://github.com/SamNzo/Bug-tracker-VariaMos/blob/master/screenshots/database.png">
 
 ## Github REST API
+<img src="https://github.com/SamNzo/Bug-tracker-VariaMos/blob/master/screenshots/api.png">

@@ -4,6 +4,7 @@ This page presents the architecture of the bug tracker.
 To check the list of frameworks/libraries/tools used to build the app check [here](https://github.com/SamNzo/Bug-tracker-VariaMos#built-using).
 
 ## Architecture
+MVC pattern
 
 ## Database model
 The database management system is **PostgreSQL**.

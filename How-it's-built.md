@@ -21,4 +21,6 @@ The following diagram shows an example of what happens when an issue is created 
 
 <img src="https://github.com/SamNzo/Bug-tracker-VariaMos/blob/master/screenshots/api example.png">
 
+The same process happens when closing, re-opening, updating, assigning or deleting an issue and when posting, editing or removing a note.
+
 

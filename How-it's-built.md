@@ -36,7 +36,7 @@ The synchronization of the app with Github is done through the [Github REST API]
 
 Whenever an issue is added/updated on the app, a request is made to the API and the corresponding action is done in [Github Issues](https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues).
 
-<img src="https://github.com/SamNzo/Bug-tracker-VariaMos/blob/master/screenshots/api.png">
+<img src="https://github.com/SamNzo/Bug-tracker-VariaMos/blob/master/screenshots/api_diagram.svg">
 
 The following diagram shows an example of what happens when an issue is created on the app **or** on Github.
 

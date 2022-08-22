@@ -4,7 +4,23 @@ This page presents the architecture of the bug tracker.
 To check the list of frameworks/libraries/tools used to build the app check [here](https://github.com/SamNzo/Bug-tracker-VariaMos#built-using).
 
 ## Architecture
-The app is built using the Model View Controller (MVC) pattern.
+The app is built using the **Model View Controller (MVC)** pattern.
+
+This pattern is mainly composed of four components: routes, models, views and controllers.
+
+**Routes**
+
+Each route is associated with a controller – more specifically, a certain function within a controller. When a URL is entered, the app attemps to find a route matching it and the HTTP request method (get, post, put, patch, delete).
+
+**Controllers**
+
+Within the controller action, two main things typically occur: the models are used to retrieve all of the necessary data from a database; and that data is passed to a view, which renders the requested page. The data retrieved via the models is generally added to a data structure (like an array), and that structure is what’s sent to the view. Here the models are in the **entity** folder.
+
+**Views**
+
+In the view, that structure of data is accessed and the information contained within is used to render the HTML content of the page the user ultimately sees in their browser.
+
+Making all these components independent makes modifying the app easier has changes do not affect the entire model. It can be maintained easily because of separation of concern. In the same time many developers can work on it at a time.
 
 <img src="https://github.com/SamNzo/Bug-tracker-VariaMos/blob/master/screenshots/mvc.png">
 

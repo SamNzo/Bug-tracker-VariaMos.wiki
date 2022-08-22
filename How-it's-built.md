@@ -26,7 +26,9 @@ Making all these components independent makes modifying the app easier has chang
 
 ## Database model
 The database management system is **PostgreSQL**.
+The database model is composed of five tables: one for bugs, one for notes, one for users, one for assignments and one for invitation codes.
 
+The following diagram shows their respective rows and how they are linked.
 <img src="https://github.com/SamNzo/Bug-tracker-VariaMos/blob/master/screenshots/database.png">
 
 ## Github REST API

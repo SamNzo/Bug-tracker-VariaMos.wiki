@@ -14,5 +14,5 @@ What would you like to do with the VariaMos Bug-tracker?
 - Want to know how to setup your work environment? Check [here](https://github.com/SamNzo/Bug-tracker-VariaMos#usage).
 - Want to know how to perform unit tests? Check the [dev testing wiki](https://github.com/SamNzo/Bug-tracker-VariaMos/wiki/Automated-testing).
 - Want to know how the app is built? Check the [dev wiki](https://github.com/SamNzo/Bug-tracker-VariaMos/wiki/How-it's-built).
-- Want to know how to use the tracker? Check the [user wiki](https://github.com/SamNzo/Bug-tracker-VariaMos/wiki/How-it-works).
+- Want to know how to use the app? Check the [user wiki](https://github.com/SamNzo/Bug-tracker-VariaMos/wiki/How-it-works).
 

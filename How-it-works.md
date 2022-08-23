@@ -57,6 +57,8 @@ Finally, they can download JSON files attached to an issue on its detailed page.
 <img src="https://github.com/SamNzo/Bug-tracker-VariaMos/blob/master/screenshots/download.png">
 
 ## Admin management
+The first admin has to be added by hand by setting the field **isAdmin** to **true** in the database (only for the first admin).
+
 Admins can see the admin list, remove or grant admin privilege to other users.
 
 To add an admin click on the **Add admin** button.

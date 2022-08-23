@@ -41,6 +41,9 @@ Once you are connected you can change your password/email and turn on/off notifi
 # Admin
 This section is about what admins can do with the app.
 
+## Getting started
+If you are a VariaMos developer you should read [this](https://github.com/SamNzo/Bug-tracker-VariaMos/blob/master/AdminsREADME.md).
+
 ## Issues management
 Admins can update, close, re-open, delete and assign issues to other admins.
 To do so, click on the actions dots on the right or on the respective buttons on the issue page.

@@ -20,7 +20,7 @@ Within the controller action, two main things typically occur: the models are us
 
 In the view, that structure of data is accessed and the information contained within is used to render the HTML content of the page the user ultimately sees in their browser.
 
-Making all these components independent makes modifying the app easier has changes do not affect the entire model. It can be maintained easily because of separation of concern. In the same time many developers can work on it at a time.
+Making all these components independent makes modifying the app easier as changes do not affect the entire model. It can be maintained easily because of separation of concern. In the same time many developers can work on it at a time.
 
 <img src="https://github.com/SamNzo/Bug-tracker-VariaMos/blob/master/screenshots/mvc.png">
 

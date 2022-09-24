@@ -10,7 +10,7 @@ This pattern is mainly composed of four components: routes, models, views and co
 
 **Routes**
 
-Each route is associated with a controller – more specifically, a certain function within a controller. When a URL is entered, the app attemps to find a route matching it and the HTTP request method (get, post, put, patch, delete).
+Each route is associated with a controller – more specifically, a certain function within a controller. When a URL is entered, the app attempts to find a route matching it and the HTTP request method (get, post, put, patch, delete).
 
 **Controllers**
 
